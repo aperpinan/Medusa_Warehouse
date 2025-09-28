@@ -1,8 +1,0 @@
-{
-  "name": "medusa-warehouse-monorepo",
-  "private": true,
-  "workspaces": [
-    "medusa-warehouse",
-    "medusa-warehouse-storefront"
-  ]
-}
